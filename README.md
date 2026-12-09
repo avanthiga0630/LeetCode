@@ -8,6 +8,7 @@ practice problems
 | ------- | ------- |
 | [0001-two-sum](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0018-4sum](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0035-search-insert-position/) | Easy |
@@ -41,6 +42,7 @@ practice problems
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0169-majority-element/) | Easy |
@@ -69,6 +71,7 @@ practice problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0018-4sum](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
