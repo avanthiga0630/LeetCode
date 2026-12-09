@@ -40,6 +40,7 @@ practice problems
 | [0350-intersection-of-two-arrays-ii](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -62,6 +63,7 @@ practice problems
 | [0169-majority-element](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0383-ransom-note](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +100,7 @@ practice problems
 | [0344-reverse-string](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +117,7 @@ practice problems
 | ------- | ------- |
 | [0136-single-number](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/0268-missing-number/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/avanthigaeswaramoorthy-cloud/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
